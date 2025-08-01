@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Speed Worlde!</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.7/dist/sketchy/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="gameContainer">
+        <h1>Speed Wordle</h1>
+        <p id="instructions">Try to guess as many words as you can before time runs out!<br>
+            <span class="text-success">Green</span> boxes indicate a correct answer and position!<br>
+            <span class="text-warning">Yellow</span> boxes indicate a correct letter but wrong position!
+            <br> Use the enter button to submit your guess!
+        </p>
+
+        <button id="startGameBtn" class="btn btn-primary btn-lg">Start Game</button>
+
+        <div id="gameArea" style="display:none;">
+            <p>Time Left: <span id="timer"></span></p>
+            <p id="scoreDisplay">Score: 0</p>
+            <div id="guessHistory"></div>
+            <div id="wordBoxes"></div>
+        </div>
+        <div id="errorArea" class="alert alert-dismissible alert-danger" style="display:none;"> </div>
+    </div>
+
+    
+    <footer>
+        <div class="footer-text">Copyright © 2025 - Ethan Moore</div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>
