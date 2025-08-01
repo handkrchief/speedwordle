@@ -1,4 +1,4 @@
-# Speed Wordle 🕐
+# Speed Wordle
 
 ## Overview
 
